@@ -1,12 +1,12 @@
 # Orbe by Turkey
 
-Interface graphique (façon Steam Switcher) pour valider les quêtes Orb de Discord sans installer les jeux.
+Interface graphique pour valider les quêtes Orb de Discord sans installer les jeux.
 Réécriture nettoyée de [strykey/orbshacker](https://github.com/strykey/orbshacker).
 
 ## Utilisation
 
 1. Télécharge `Orbe_by_Turkey.bat` dans la dernière [release](../../releases).
-2. Double-clique dessus. Python 3 est requis : s'il manque, le script te donne la commande `winget` à coller.
+2. Double-clique dessus. Python 3 est requis : s'il manque, le script te donne la commande à coller dans le cmd.
 3. L'interface s'ouvre dans ton navigateur, suis les étapes affichées.
 4. Laisse la fenêtre noire ouverte tant que tu utilises l'appli.
 
