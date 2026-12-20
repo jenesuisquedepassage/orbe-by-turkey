@@ -3,8 +3,6 @@
 A simple desktop GUI to complete Discord Orb quests without installing the games.
 Clean rewrite of [strykey/orbshacker](https://github.com/strykey/orbshacker).
 
-<img width="2559" height="1439" alt="Orbe by Turkey interface" src="https://github.com/user-attachments/assets/4869374d-97d2-4dda-9435-78f57bfbacf0" />
-
 ## Features
 
 - One-click launch of every quest game, with a timer for each one
@@ -27,3 +25,7 @@ Clean rewrite of [strykey/orbshacker](https://github.com/strykey/orbshacker).
 - The only outgoing connections: Discord API (game list), Steam search, GitHub API (update check).
 
 > ⚠️ Spoofing quests may violate Discord's Terms of Service. Use at your own risk.
+
+## Screenshot
+
+<img width="2559" height="1439" alt="Orbe by Turkey interface" src="https://github.com/user-attachments/assets/4869374d-97d2-4dda-9435-78f57bfbacf0" />
